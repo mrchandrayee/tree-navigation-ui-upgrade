@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Basic and premium interactive tree navigation UI built with HTML, CSS and JavaScript.">
+<title>Tree Navigation UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>TREE NAVIGATION UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="comparison">
+    <article class="example">
+      <h2>BASIC TREE NAV UI</h2>
+      <div class="tree-card basic-card">
+        <button class="add-new" data-add="basic"><span>＋</span> Add new</button>
+        <div class="tree-list" id="basic-tree" aria-label="Basic file tree"></div>
+      </div>
+    </article>
+
+    <article class="example">
+      <h2>PREMIUM TREE NAV UI</h2>
+      <div class="tree-card premium-card">
+        <header class="workspace">
+          <div class="workspace-avatar">MR</div>
+          <div class="workspace-name"><strong>Morgan Regior</strong><small>Workspace</small></div>
+          <button class="workspace-switch" aria-label="Switch workspace">⌄</button>
+          <button class="more-button" aria-label="Workspace menu">···</button>
+        </header>
+        <button class="add-new premium-add" data-add="premium"><span>＋</span> Add new</button>
+        <div class="tree-list premium-tree" id="premium-tree" aria-label="Premium file tree"></div>
+        <button class="browse-all" data-browse="premium"><span class="grid-icon">▦</span> Browse all</button>
+      </div>
+    </article>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
